@@ -1,0 +1,36 @@
+2026.03.15 12:12:23 INFO  Started: Metals version 1.6.6 in folders '/Users/pranavanand/Workspace/coprac' for client Visual Studio Code 1.111.0.[0m
+2026.03.15 12:12:23 INFO  Memory monitor started[0m
+2026.03.15 12:12:23 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.03.15 12:12:24 WARN  no build tool detected in workspace '/Users/pranavanand/Workspace/coprac'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. [0m
+2026.03.15 12:12:24 WARN  Build server is not auto-connectable.[0m
+2026.03.15 12:12:24 WARN  no build target for: /Users/pranavanand/Workspace/coprac/Main.java[0m
+2026.03.15 12:12:24 WARN  Running javac-semanticdb failed for file:///Users/pranavanand/Workspace/coprac/Main.java. Output:
+[0m
+2026.03.15 12:12:26 INFO  no build target found for /Users/pranavanand/Workspace/coprac/Main.java. Using fallback presentation compiler.[0m
+2026.03.15 12:12:26 INFO  no build target found for /Users/pranavanand/Workspace/coprac/Main.java. Using fallback presentation compiler.[0m
+2026.03.15 12:12:26 WARN  no build target for: /Users/pranavanand/Workspace/coprac/Main.java[0m
+2026.03.15 12:12:57 INFO  no build target found for /Users/pranavanand/Workspace/coprac/Main.java. Using fallback presentation compiler.[0m
+2026.03.15 12:12:57 INFO  no build target found for /Users/pranavanand/Workspace/coprac/Main.java. Using fallback presentation compiler.[0m
+2026.03.15 12:12:57 WARN  no build target for: /Users/pranavanand/Workspace/coprac/Main.java[0m
+2026.03.15 12:12:57 INFO  no build target found for /Users/pranavanand/Workspace/coprac/Main.java. Using fallback presentation compiler.[0m
+2026.03.15 12:12:57 INFO  no build target found for /Users/pranavanand/Workspace/coprac/Main.java. Using fallback presentation compiler.[0m
+2026.03.15 12:12:57 INFO  no build target found for /Users/pranavanand/Workspace/coprac/Main.java. Using fallback presentation compiler.[0m
+2026.03.15 12:12:57 INFO  no build target found for /Users/pranavanand/Workspace/coprac/Main.java. Using fallback presentation compiler.[0m
+2026.03.15 12:12:57 INFO  no build target found for /Users/pranavanand/Workspace/coprac/Main.java. Using fallback presentation compiler.[0m
+2026.03.15 12:12:57 WARN  Running javac-semanticdb failed for file:///Users/pranavanand/Workspace/coprac/Main.java. Output:
+[0m
+2026.03.15 12:12:58 WARN  no build target for: /Users/pranavanand/Workspace/coprac/Main.java[0m
+2026.03.15 12:12:58 INFO  no build target found for /Users/pranavanand/Workspace/coprac/Main.java. Using fallback presentation compiler.[0m
+Mar 15, 2026 12:13:01 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Mar 15, 2026 12:13:01 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.03.15 12:13:01 INFO  no build target found for /Users/pranavanand/Workspace/coprac/Main.java. Using fallback presentation compiler.[0m
+Mar 15, 2026 12:13:01 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.03.15 12:13:01 INFO  no build target found for /Users/pranavanand/Workspace/coprac/Main.java. Using fallback presentation compiler.[0m
+2026.03.15 12:13:21 INFO  no build target found for /Users/pranavanand/Workspace/coprac/Main.java. Using fallback presentation compiler.[0m
+2026.03.15 12:14:06 INFO  no build target found for /Users/pranavanand/Workspace/coprac/Main.java. Using fallback presentation compiler.[0m
+2026.03.15 12:14:06 WARN  no build target for: /Users/pranavanand/Workspace/coprac/Main.java[0m
+2026.03.15 12:14:06 INFO  no build target found for /Users/pranavanand/Workspace/coprac/Main.java. Using fallback presentation compiler.[0m
+2026.03.15 12:14:06 INFO  no build target found for /Users/pranavanand/Workspace/coprac/Main.java. Using fallback presentation compiler.[0m
